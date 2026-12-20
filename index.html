@@ -208,7 +208,7 @@
     if(cached && !force && Date.now()-cached.t<10*60*1000){
       apply(cached.data, cached.t); return;
     }
-    fetch(API,{headers:{'Accept':'application/vnd.github+json'}})
+    fetch(API+(force?'&_cb='+Date.now():''),{cache:'no-store',headers:{'Accept':'application/vnd.github+json'}})
       .then(function(r){if(!r.ok) throw new Error('GitHub API HTTP '+r.status); return r.json()})
       .then(function(d){
         if(d.truncated) setStatus('⚠ 文件过多，列表被 GitHub 截断','',true);
