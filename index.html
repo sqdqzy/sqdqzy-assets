@@ -39,8 +39,8 @@
     color:var(--muted);font-size:12px;cursor:pointer;transition:.15s;user-select:none}
   .chip:hover{border-color:var(--dim);color:var(--fg)}
   .chip.on{background:var(--accent2);border-color:var(--accent2);color:#fff}
-  .btn{padding:8px 13px;background:var(--panel);border:1px solid var(--line);border-radius:8px;
-    color:var(--fg);font-size:12.5px;cursor:pointer;transition:.15s;white-space:nowrap}
+  .btn{display:inline-block;padding:8px 13px;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+    color:var(--fg);font-size:12.5px;cursor:pointer;transition:.15s;white-space:nowrap;line-height:1.4}
   .btn:hover{border-color:var(--accent);color:var(--accent)}
   .btn.primary{background:var(--accent2);border-color:var(--accent2);color:#fff;font-weight:600}
   .btn.primary:hover{background:#388bfd;color:#fff}
@@ -156,7 +156,7 @@
     <div class="mbody" id="mBody"></div>
     <div class="mfoot">
       <span class="path" id="mPath">—</span>
-      <button class="btn primary" id="mDownload">⬇ 下载</button>
+      <a class="btn primary" id="mDownload" href="#" download>⬇ 下载</a>
     </div>
   </div>
 </div>
